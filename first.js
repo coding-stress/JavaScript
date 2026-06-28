@@ -125,4 +125,5 @@ const profile = {
     bio : "Apna Collage | Ex-Microsoft, DRDO To educate someone is the highest privilege"
 }
 
+console.log(profile)
 console.log(typeof profile["username"])
